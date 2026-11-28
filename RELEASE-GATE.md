@@ -1,0 +1,2 @@
+# Release gate
+ENGINEERING_PREVIEW / HARDWARE_VALIDATION_PENDING. Linux demo and mocked ABI checks are not real KWin validation. Windows cross-compilation does not establish Windows runtime behavior. Experimental drag remains off by default. Hybrid packet support is offline only. No automatic shim installation, real-device setting changes, production releases or signing. Report actual source, commands, toolchain, test results, artifacts and limitations. Hardware, install/rollback and signatures require separate validation.

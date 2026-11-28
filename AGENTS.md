@@ -1,0 +1,2 @@
+# Agent instructions
+Preserve Go/C and embedded UI; initial import preserves runtime source bytes. Use the fixed build recipe. Proposal models only propose bounded changes. Do not add workflows, credentials, private logs, device IDs or binary artifacts. Never force push. One writer per worktree; after baseline import use feature branches and targeted tests. No automatic installation or changes to user settings. Hardware gates remain NOT_RUN until verified. Preserve third-party notices; root license is an owner decision.

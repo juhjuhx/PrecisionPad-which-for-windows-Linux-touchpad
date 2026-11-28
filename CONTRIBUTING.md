@@ -1,0 +1,2 @@
+# Contribution workflow
+One writer per worktree. Reproduce an issue before a minimal patch, run affected and original regression tests, capture actual diagnostics and commit SHA. Keep private logs, credentials, device IDs and binaries out of Git. Use scoped feature branches after initial import. No formal release or CI activation without owner approval. Report commands, exit codes, platform, toolchain, tests and untested cases.
